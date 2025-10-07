@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors */
+    --primary-background: #000000;
+    --primary-foreground: #ffffff;
+    --primary-dark: #120000;
+    
+    /* Secondary Colors */
+    --secondary-background: #ffffff;
+    --secondary-foreground: #000000;
+    --secondary-light: #f8f9fd;
+    
+    /* Accent Colors */
+    --accent-color: #f13434;
+    --accent-foreground: #ffffff;
+    --accent-success: #14ae5c;
+    
+    /* Text Colors */
+    --text-primary: #000000;
+    --text-secondary: #ffffff;
+    --text-accent: #f13434;
+    --text-success: #14ae5c;
+    
+    /* Background Colors */
+    --bg-main: #f8f9fd;
+    --bg-card: #ffffff;
+    --bg-dark: #120000;
+    --bg-primary: #000000;
+    
+    /* Component Colors */
+    --header-bg: #000000;
+    --header-text: #ffffff;
+    --footer-bg: #120000;
+    --button-bg-primary: #000000;
+    --button-bg-accent: #f13434;
+    --button-text-primary: #ffffff;
+    --button-text-secondary: #000000;
+    --search-bg: #ffffff;
+    --input-bg: #ffffff;
+    --input-text: #f13434;
+    
+    /* Typography Variables */
+    --font-size-xs: 13px;
+    --font-size-sm: 15px;
+    --font-size-base: 16px;
+    --font-size-lg: 20px;
+    --font-size-xl: 24px;
+    --font-size-2xl: 30px;
+    --font-size-3xl: 60px;
+    --font-size-4xl: 75px;
+    --font-size-5xl: 135px;
+    --font-size-6xl: 300px;
+    
+    /* Font Weight Variables */
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-bold: 700;
+    --font-weight-black: 900;
+    
+    /* Line Height Variables */
+    --line-height-tight: 20px;
+    --line-height-normal: 24px;
+    --line-height-relaxed: 30px;
+    --line-height-loose: 31px;
+    --line-height-xl: 36px;
+    --line-height-2xl: 45px;
+    --line-height-3xl: 90px;
+    --line-height-4xl: 113px;
+    --line-height-5xl: 150px;
+    --line-height-6xl: 450px;
+    
+    /* Spacing Variables */
+    --spacing-xs: 4px;
+    --spacing-sm: 6px;
+    --spacing-md: 8px;
+    --spacing-lg: 10px;
+    --spacing-xl: 12px;
+    --spacing-2xl: 14px;
+    --spacing-3xl: 16px;
+    --spacing-4xl: 18px;
+    --spacing-5xl: 20px;
+    --spacing-6xl: 22px;
+    --spacing-7xl: 24px;
+    --spacing-8xl: 26px;
+    --spacing-9xl: 28px;
+    --spacing-10xl: 30px;
+    --spacing-11xl: 32px;
+    --spacing-12xl: 34px;
+    --spacing-13xl: 38px;
+    --spacing-14xl: 40px;
+    --spacing-15xl: 42px;
+    --spacing-16xl: 44px;
+    --spacing-17xl: 48px;
+    --spacing-18xl: 54px;
+    --spacing-19xl: 56px;
+    --spacing-20xl: 62px;
+    --spacing-21xl: 66px;
+    --spacing-22xl: 70px;
+    --spacing-23xl: 72px;
+    --spacing-24xl: 76px;
+    --spacing-25xl: 84px;
+    --spacing-26xl: 94px;
+    --spacing-27xl: 98px;
+    --spacing-28xl: 110px;
+    --spacing-29xl: 126px;
+    --spacing-30xl: 142px;
+    --spacing-31xl: 150px;
+    --spacing-32xl: 154px;
+    --spacing-33xl: 160px;
+    --spacing-34xl: 232px;
+    --spacing-35xl: 234px;
+    --spacing-36xl: 238px;
+    --spacing-37xl: 244px;
+    --spacing-38xl: 296px;
+    --spacing-39xl: 300px;
+    --spacing-40xl: 304px;
+    --spacing-41xl: 314px;
+    --spacing-42xl: 316px;
+    --spacing-43xl: 358px;
+    --spacing-44xl: 570px;
+    --spacing-45xl: 700px;
+    
+    /* Border Radius Variables */
+    --radius-sm: 12px;
+    --radius-md: 18px;
+    --radius-lg: 20px;
+    --radius-xl: 22px;
+    --radius-2xl: 24px;
+    --radius-3xl: 26px;
+    --radius-4xl: 28px;
+    --radius-5xl: 30px;
+    --radius-6xl: 32px;
+    --radius-7xl: 34px;
+    --radius-8xl: 36px;
+    --radius-9xl: 74px;
+    
+    /* Layout Variables */
+    --width-xs: 48px;
+    --width-sm: 52px;
+    --width-md: 58px;
+    --width-lg: 66px;
+    --width-xl: 72px;
+    --width-logo: 220px;
+    --width-logo-alt: 250px;
+    --width-container: 432px;
+    --width-full: 1370px;
+  }
+}
