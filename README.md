@@ -1,4 +1,6 @@
-# Next.js with Tailwind CSS
+# SharkD
+
+Halftime bets predictions with notifications -> place inside n8n
 
 A modern Next.js 14 application built with JavaScript and Tailwind CSS.
 
@@ -74,7 +76,7 @@ This project uses Tailwind CSS for styling with the following features:
 ## 📱 Deployment
 
 Build the application for production:
-  ```bash
+  ```
   npm run build
   ```
 
