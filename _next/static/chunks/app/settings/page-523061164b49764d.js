@@ -1,0 +1,2 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[938],{2716:function(e,n,t){Promise.resolve().then(t.bind(t,3878))},3878:function(e,n,t){"use strict";t.r(n),t.d(n,{default:function(){return f}});var u=t(2265),r=t(1169);function f(){let e=(0,r.useRouter)();return(0,u.useEffect)(()=>{e.replace("/settings/profile")},[e]),null}}},function(e){e.O(0,[971,23,744],function(){return e(e.s=2716)}),_N_E=e.O()}]);
+//# sourceMappingURL=page-523061164b49764d.js.map
